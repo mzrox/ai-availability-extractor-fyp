@@ -7,7 +7,7 @@ services:
     ports:
       - "8010:8010"
     environment:
-      - GEMINI_API_KEY=${GEMINI_API_KEY:-YOUR_GEMINI_API_KEY}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
     volumes:
       - ./templates:/app/templates
     restart: unless-stopped

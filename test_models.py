@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 import warnings
 warnings.filterwarnings('ignore', category=FutureWarning)
@@ -5,7 +6,7 @@ warnings.filterwarnings('ignore', category=FutureWarning)
 import google.generativeai as genai
 
 # Configure API
-API_KEY = "YOUR_GEMINI_API_KEY"
+API_KEY = os.getenv("GEMINI_API_KEY", "")
 genai.configure(api_key=API_KEY)
 
 print("Testing Gemini API models...")
